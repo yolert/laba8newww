@@ -1,0 +1,3 @@
+info
+execute_script circular_script_a.txt
+print_unique_should_be_expelled

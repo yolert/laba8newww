@@ -1,0 +1,18 @@
+insert
+Группа Бетта
+100
+50.5
+25
+10
+DISTANCE_EDUCATION
+SECOND
+да
+Иванов Иван
+75
+RUSSIA
+show
+info
+filter_contains_name Альфа
+count_less_than_form_of_education FULL_TIME_EDUCATION
+print_unique_should_be_expelled
+help

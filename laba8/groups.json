@@ -1,0 +1,16 @@
+{
+  "1": {
+    "id": 1,
+    "name": "help",
+    "coordinates": {
+      "x": 5,
+      "y": 6.0
+    },
+    "creationDate": "2026-04-22T17:01:27.184805500+03:00[Europe/Moscow]",
+    "studentsCount": 3,
+    "shouldBeExpelled": 6,
+    "formOfEducation": null,
+    "semesterEnum": "SECOND",
+    "groupAdmin": null
+  }
+}

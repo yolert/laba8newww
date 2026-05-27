@@ -1,0 +1,2 @@
+execute_script circular_script_b.txt
+show
